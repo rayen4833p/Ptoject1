@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعرض الفني الإلكتروني</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        
+        /* قسم فريق العمل */
+        .team-section {
+            background-color: #fff;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .team-title {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .member-card {
+            width: 280px;
+            background-color: #f5f7fa;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .member-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .member-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .member-info {
+            padding: 20px;
+        }
+        
+        .member-name {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .member-role {
+            color: #7f8c8d;
+            font-weight: bold;
+        }
+        
+        .member-bio {
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+        
+        /* قسم الأعمال الفنية */
+        .artworks-section {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .artworks-title {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .artworks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .artwork-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .artwork-card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .artwork-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .artwork-details {
+            padding: 20px;
+        }
+        
+        .artwork-title {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .artwork-artist {
+            color: #3498db;
+            font-weight: bold;
+        }
+        
+        .artwork-desc {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        
+        .artwork-theme {
+            display: inline-block;
+            background-color: #e0f7fa;
+            color: #00838f;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .team-members {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .member-card {
+                width: 100%;
+                max-width: 350px;
+            }
+            
+            .artworks-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- قسم فريق العمل -->
+        <section class="team-section">
+            <h2 class="team-title">فريق المعرض الفني</h2>
+            <div class="team-members">
+                <div class="member-card">
+                    
+                    <div class="member-info">
+                        <h3 class="member-name">rayen aydi</h3>
+                        <p class="member-role">إعداد الجانب التقني</p>
+                        
+                    </div>
+					 <div class="member-info">
+                        <h3 class="member-name">yassmine gouiaa</h3>
+                        <p class="member-role">إعداد الوحات </p>
+                        
+                    </div>
+                </div>
+                
+                
+                </div>
+            </div>
+        </section>
+        
+        <!-- قسم الأعمال الفنية -->
+        <section class="artworks-section">
+            <h2 class="artworks-title">الأعمال الفنية</h2>
+            <div class="artworks-grid">
+                <div class="artwork-card">
+                    <img src="C:\Users\samsung\Desktop\project1\images/1.jpg" alt="" class="artwork-img">
+                    <div class="artwork-details">
+                        <h3 class="artwork-title">ليلة إكتمال القمر</h3>
+                        <p class="artwork-desc">.</p>
+
+                    </div>
+                </div>
+                
+                <div class="artwork-card">
+                    <img src="C:\Users\samsung\Desktop\project1\images/2.jpg" alt="" class="artwork-img">
+                    <div class="artwork-details">
+                        <h3 class="artwork-title">المنارة المرشدة</h3>
+                        <p class="artwork-desc">. </p>
+                        
+                    </div>
+                </div>
+                
+               
+            </div>
+        </section>
+    </div>
+</body>
+</html>
